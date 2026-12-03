@@ -50,7 +50,7 @@ focus, `G` toggles the grain.
 |---|---|
 | `replica/index.html`, `styles.css`, `app.js` | The page, styles, and the gallery, animation and interaction code (ES module) |
 | `replica/discs.js`, `disc-worker.js` | The invented catalog and the procedural disc painter (Worker with a main-thread fallback) |
-| `replica/assets/vendor/` | three.js r178, GSAP 3.13 with CustomEase, ScrollTrigger and SplitText, and Lenis, all vendored |
+| `replica/assets/vendor/` | three.js r178 (the official `three.module.min.js` and `three.core.min.js` from the npm package), GSAP 3.13 with CustomEase, ScrollTrigger and SplitText, and Lenis, all vendored |
 | `replica/assets/noise.svg` | Fallback grain tile (the page normally generates its own) |
 | `replica/icons/` | Favicon and touch icons generated from `docs/brand/icon.svg` |
 | `ENHANCEMENTS.md` | Current state, ranked improvements, researched libraries, what was built and owner decisions |

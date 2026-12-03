@@ -1,4 +1,4 @@
-import * as THREE from './assets/vendor/three/three.module.CFOTFKy5.js';
+import * as THREE from './assets/vendor/three/three.module.min.js';
 import { CATALOG, paintDisc, makeCanvas, discOutputs } from './discs.js';
 
 const $ = (s, r = document) => r.querySelector(s);
