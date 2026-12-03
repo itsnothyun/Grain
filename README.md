@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="docs/brand/icon.png" width="128" height="128" alt="Grain icon">
+  <img src="docs/brand/header.png" width="640" alt="Grain: icon and dot-matrix name">
 </p>
-
-<h1 align="center">Grain</h1>
 
 <p align="center">A monochrome, film-grain gallery of 3D discs for twelve films that don't exist.</p>
 
@@ -54,10 +52,11 @@ focus, `G` toggles the grain.
 | `replica/discs.js`, `disc-worker.js` | The invented catalog and the procedural disc painter (Worker with a main-thread fallback) |
 | `replica/assets/vendor/` | three.js r178, GSAP 3.13 with CustomEase, ScrollTrigger and SplitText, and Lenis, all vendored |
 | `replica/assets/noise.svg` | Fallback grain tile (the page normally generates its own) |
+| `replica/icons/` | Favicon and touch icons generated from `docs/brand/icon.svg` |
 | `ENHANCEMENTS.md` | Current state, ranked improvements, researched libraries, what was built and owner decisions |
 | `notes/AUDIT.md` | Our written analysis of how a 3D disc gallery works, with the parameters we matched |
 | `notes/enhance/` | Screenshots of the current version |
-| `docs/brand/` | App icon: `icon.png` and the generated options it was picked from |
+| `docs/brand/` | Icon masters (`symbol.svg`, `icon.svg`, `icon-full-bleed.svg`), `icon.png` (1024), `header.png`, `concepts.png` (the three concepts and why one was chosen) and `explorations/` (earlier image-model sketches) |
 
 ## Credits and licences
 
@@ -72,4 +71,4 @@ focus, `G` toggles the grain.
   its own discs, catalog and identity; this repository contains none of that site's code, artwork,
   film data or branding. The captured material we studied is not ours to redistribute and is kept
   out of the repository.
-- The icon was drawn as SVG in our dot-matrix style (see `docs/brand/`).
+- The icon is our own dot-matrix drawing, built as SVG following the [logo-design skill](https://github.com/kaankiziltug/logo-design-skill) (MIT); see `docs/brand/`.
